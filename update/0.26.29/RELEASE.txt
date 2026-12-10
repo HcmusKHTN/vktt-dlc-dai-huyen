@@ -1,0 +1,1 @@
+0.26.29: Giữ nút test khi trạng thái game cập nhật.
