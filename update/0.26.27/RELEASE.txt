@@ -1,0 +1,1 @@
+0.26.27: làm mờ các lựa chọn chưa bấm được, không đổi luật mở khóa.
