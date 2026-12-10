@@ -1,0 +1,1 @@
+0.26.28: làm mờ nút vệt mực đang bị khóa trong popup sự kiện.
