@@ -1,23 +1,23 @@
 {
   "id": "canh_gioi_hau_hoa_than",
   "channel": "vktt-dai-huyen-full-v1",
-  "version": "0.26.27",
+  "version": "0.26.28",
   "from": "0.26.26",
   "files": [
     {
       "path": "main.js",
-      "size": 2292435,
-      "sha256": "620dbf00875ac5f93d52fdd0821f0735a5d783760a00966f9d6624d5ddb7288b"
+      "size": 2293153,
+      "sha256": "898fc8e93170584db0f378cd9c145573f07d8e3ce84659954d25b6796232ac1f"
     },
     {
       "path": "mod.yaml",
       "size": 4209,
-      "sha256": "33606c8dcec0e9bea1b43c44570f2d35ed810c853f4a5a31e1217c618807c083"
+      "sha256": "32a38f732aec32535aa1d2bb3ce515b824338c55a0bf712eccff3bbe84d681b4"
     },
     {
       "path": "README.md",
-      "size": 76206,
-      "sha256": "380e25ade6dfae398ea2a0cb97c388bae68221c2b5019b9dcfb66a2ac344d31d"
+      "size": 76453,
+      "sha256": "6484b8614e221ac120d367d33fc69a7cfbbb29f39f68803cdd0a38608ec5a423"
     }
   ]
 }
